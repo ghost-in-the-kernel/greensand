@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "c25334cfc531457368cfbb3f131ca8fbc95a02c3",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-20T03:34:46.287Z",
+  "command": "suite-builder build greensand.ai",
+  "templates": "crawl/greensand.ai.templates.json",
+  "crawl": "crawl/greensand.ai.crawl.json",
+  "crawlFileSaved": "2026-12-20T03:34:45.892Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "da87ed2aad8d7757",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

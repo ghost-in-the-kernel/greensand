@@ -1,0 +1,110 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/resources",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "ResourcesPage",
+      "patterns": [
+        "/resources"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/team",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "TeamPage",
+      "patterns": [
+        "/team"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/ai-quality-infrastructure",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "AiQualityInfrastructurePage",
+      "patterns": [
+        "/ai-quality-infrastructure"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/service-contracts-intelligence",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "ServiceContractsIntelligencePage",
+      "patterns": [
+        "/service-contracts-intelligence"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/nori",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "NoriPage",
+      "patterns": [
+        "/nori"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    },
+    {
+      "id": "type:/jobs/*",
+      "kind": "page-type",
+      "introducedAt": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca",
+      "cls": "JobPage",
+      "patterns": [
+        "/jobs/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "da87ed2aad8d7757fea5faa7e1079ed6014f2124e99b312beecc93d46f17fcca"
+      }
+    }
+  ]
+}

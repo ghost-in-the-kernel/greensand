@@ -1,0 +1,3981 @@
+{
+  "version": 2,
+  "crawl": {
+    "file": "crawl/greensand.ai.crawl.json",
+    "sha256": "b275eff130c8a9e57b985da78949699ca2e244b425ed9488e9843ae6e04173f9"
+  },
+  "entities": {
+    "type:/": {
+      "kind": "type",
+      "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]",
+      "facts": [
+        "page HomePage",
+        "page HomePage opens ()",
+        "page HomePage url-shapes /",
+        "page HomePage doors read, verify",
+        "page HomePage settles 300",
+        "page HomePage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 37,
+          "fact": "page HomePage",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 57,
+          "fact": "page HomePage opens ()",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 64,
+          "fact": "page HomePage url-shapes /",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 37,
+          "fact": "page HomePage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 98,
+          "fact": "page HomePage settles 300",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 43,
+          "fact": "page HomePage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page HomePage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 48,
+          "fact": "page HomePage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/:Robust Contract Intelligence": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page HomePage loaded-when \"Robust Contract Intelligence\"",
+        "page HomePage check \"Robust Contract Intelligence\" spelled \"Robust Contract Intelligence\" by role heading \"Robust Contract Intelligence\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 47,
+          "fact": "page HomePage loaded-when \"Robust Contract Intelligence\"",
+          "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 22,
+          "fact": "page HomePage check \"Robust Contract Intelligence\" spelled \"Robust Contract Intelligence\" by role heading \"Robust Contract Intelligence\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Your AI system": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page HomePage loaded-when \"Your AI system\"",
+        "page HomePage check \"Your AI system\" spelled \"Your AI system\" by role heading \"Your AI system\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomePage.java",
+          "line": 47,
+          "fact": "page HomePage loaded-when \"Your AI system\"",
+          "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 26,
+          "fact": "page HomePage check \"Your AI system\" spelled \"Your AI system\" by role heading \"Your AI system\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:AI Quality Infrastructure": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"AI Quality Infrastructure\" spelled \"AI Quality Infrastructure\" by role heading \"AI Quality Infrastructure\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 30,
+          "fact": "page HomePage check \"AI Quality Infrastructure\" spelled \"AI Quality Infrastructure\" by role heading \"AI Quality Infrastructure\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Service Contract Intelligence": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Service Contract Intelligence\" spelled \"Service Contract Intelligence\" by role heading \"Service Contract Intelligence\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 34,
+          "fact": "page HomePage check \"Service Contract Intelligence\" spelled \"Service Contract Intelligence\" by role heading \"Service Contract Intelligence\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Enterprise systems": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Enterprise systems\" spelled \"Enterprise systems\" by role heading \"Enterprise systems\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 38,
+          "fact": "page HomePage check \"Enterprise systems\" spelled \"Enterprise systems\" by role heading \"Enterprise systems\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Insurance Policy Intelligence": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Insurance Policy Intelligence\" spelled \"Insurance Policy Intelligence\" by role heading \"Insurance Policy Intelligence\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/home/HomeElements.java",
+          "line": 42,
+          "fact": "page HomePage check \"Insurance Policy Intelligence\" spelled \"Insurance Policy Intelligence\" by role heading \"Insurance Policy Intelligence\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/resources": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /careers, shares 48% of its layout and 0% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page ResourcesPage",
+        "page ResourcesPage opens ()",
+        "page ResourcesPage url-shapes /resources",
+        "page ResourcesPage doors click, read, verify",
+        "page ResourcesPage settles 100",
+        "page ResourcesPage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 42,
+          "fact": "page ResourcesPage",
+          "why": "no other page read is enough like it (the closest, /careers, shares 48% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 63,
+          "fact": "page ResourcesPage opens ()",
+          "why": "no other page read is enough like it (the closest, /careers, shares 48% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 70,
+          "fact": "page ResourcesPage url-shapes /resources",
+          "why": "no other page read is enough like it (the closest, /careers, shares 48% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 42,
+          "fact": "page ResourcesPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 105,
+          "fact": "page ResourcesPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 49,
+          "fact": "page ResourcesPage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/resources:TECHNICAL_ANALYSIS_WHY_AI_REMAINS_BUTTON": {
+      "kind": "control",
+      "why": "seen on /resources: button \"TECHNICAL ANALYSIS Why AI Remains Non-Robust\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ResourcesPage element TECHNICAL_ANALYSIS_WHY_AI_REMAINS_BUTTON xpath //button[starts-with(normalize-space(),'Technical AnalysisWhy AI Remains')]",
+        "page ResourcesPage click technicalAnalysisWhyAiRemains on TECHNICAL_ANALYSIS_WHY_AI_REMAINS_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 54,
+          "fact": "page ResourcesPage element TECHNICAL_ANALYSIS_WHY_AI_REMAINS_BUTTON xpath //button[starts-with(normalize-space(),'Technical AnalysisWhy AI Remains')]",
+          "why": "seen on /resources: button \"TECHNICAL ANALYSIS Why AI Remains Non-Robust\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/actions/ResourcesClickActions.java",
+          "line": 26,
+          "fact": "page ResourcesPage click technicalAnalysisWhyAiRemains on TECHNICAL_ANALYSIS_WHY_AI_REMAINS_BUTTON",
+          "why": "seen on /resources: button \"TECHNICAL ANALYSIS Why AI Remains Non-Robust\""
+        }
+      ]
+    },
+    "control:/resources:INDUSTRY_INSIGHTS_THE_GEN_AI_BUTTON": {
+      "kind": "control",
+      "why": "seen on /resources: button \"INDUSTRY INSIGHTS The GenAI Divide\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ResourcesPage element INDUSTRY_INSIGHTS_THE_GEN_AI_BUTTON xpath //button[normalize-space()='Industry InsightsThe GenAI Divide']",
+        "page ResourcesPage click industryInsightsTheGenAi on INDUSTRY_INSIGHTS_THE_GEN_AI_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 57,
+          "fact": "page ResourcesPage element INDUSTRY_INSIGHTS_THE_GEN_AI_BUTTON xpath //button[normalize-space()='Industry InsightsThe GenAI Divide']",
+          "why": "seen on /resources: button \"INDUSTRY INSIGHTS The GenAI Divide\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/actions/ResourcesClickActions.java",
+          "line": 35,
+          "fact": "page ResourcesPage click industryInsightsTheGenAi on INDUSTRY_INSIGHTS_THE_GEN_AI_BUTTON",
+          "why": "seen on /resources: button \"INDUSTRY INSIGHTS The GenAI Divide\""
+        }
+      ]
+    },
+    "control:/resources:CASE_STUDIES_AI_IMPACT_ACROSS_BUTTON": {
+      "kind": "control",
+      "why": "seen on /resources: button \"CASE STUDIES AI Impact Across Domains\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ResourcesPage element CASE_STUDIES_AI_IMPACT_ACROSS_BUTTON xpath //button[normalize-space()='Case StudiesAI Impact Across Domains']",
+        "page ResourcesPage click caseStudiesAiImpactAcross on CASE_STUDIES_AI_IMPACT_ACROSS_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 60,
+          "fact": "page ResourcesPage element CASE_STUDIES_AI_IMPACT_ACROSS_BUTTON xpath //button[normalize-space()='Case StudiesAI Impact Across Domains']",
+          "why": "seen on /resources: button \"CASE STUDIES AI Impact Across Domains\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/actions/ResourcesClickActions.java",
+          "line": 44,
+          "fact": "page ResourcesPage click caseStudiesAiImpactAcross on CASE_STUDIES_AI_IMPACT_ACROSS_BUTTON",
+          "why": "seen on /resources: button \"CASE STUDIES AI Impact Across Domains\""
+        }
+      ]
+    },
+    "structure:/resources:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page ResourcesPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 50,
+          "fact": "page ResourcesPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/resources:Articles": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page ResourcesPage loaded-when \"Articles\"",
+        "page ResourcesPage check \"Articles\" spelled \"Articles\" by role heading \"Articles\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 53,
+          "fact": "page ResourcesPage loaded-when \"Articles\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 22,
+          "fact": "page ResourcesPage check \"Articles\" spelled \"Articles\" by role heading \"Articles\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/resources:Why AI remains non-robust for critical enterprise applications": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page)",
+      "facts": [
+        "page ResourcesPage check \"Why AI remains non-robust for critical enterprise applications\" spelled \"Why AI remains non-robust for critical enterprise applications\" by role heading \"Why AI remains non-robust for critical enterprise applications\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 28,
+          "fact": "page ResourcesPage check \"Why AI remains non-robust for critical enterprise applications\" spelled \"Why AI remains non-robust for critical enterprise applications\" by role heading \"Why AI remains non-robust for critical enterprise applications\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/resources:Fragility of Models in Real-World Contexts": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page ResourcesPage loaded-when \"Fragility of Models in Real-World Contexts\"",
+        "page ResourcesPage check \"Fragility of Models in Real-World Contexts\" spelled \"Fragility of Models in Real-World Contexts\" by role heading \"Fragility of Models in Real-World Contexts\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesPage.java",
+          "line": 53,
+          "fact": "page ResourcesPage loaded-when \"Fragility of Models in Real-World Contexts\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 32,
+          "fact": "page ResourcesPage check \"Fragility of Models in Real-World Contexts\" spelled \"Fragility of Models in Real-World Contexts\" by role heading \"Fragility of Models in Real-World Contexts\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/resources:Opaque Decision-Making (Lack of Interpretability)": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page)",
+      "facts": [
+        "page ResourcesPage check \"Opaque Decision-Making (Lack of Interpretability)\" spelled \"Opaque Decision-Making (Lack of Interpretability)\" by role heading \"Opaque Decision-Making (Lack of Interpretability)\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 36,
+          "fact": "page ResourcesPage check \"Opaque Decision-Making (Lack of Interpretability)\" spelled \"Opaque Decision-Making (Lack of Interpretability)\" by role heading \"Opaque Decision-Making (Lack of Interpretability)\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/resources:Data Dependency and Quality Risks": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page)",
+      "facts": [
+        "page ResourcesPage check \"Data Dependency and Quality Risks\" spelled \"Data Dependency and Quality Risks\" by role heading \"Data Dependency and Quality Risks\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 40,
+          "fact": "page ResourcesPage check \"Data Dependency and Quality Risks\" spelled \"Data Dependency and Quality Risks\" by role heading \"Data Dependency and Quality Risks\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/resources:Weakness in Adaptability and Generalization": {
+      "kind": "check",
+      "why": "every page of ResourcesPage the crawl read showed it (1 page)",
+      "facts": [
+        "page ResourcesPage check \"Weakness in Adaptability and Generalization\" spelled \"Weakness in Adaptability and Generalization\" by role heading \"Weakness in Adaptability and Generalization\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/resources/ResourcesElements.java",
+          "line": 44,
+          "fact": "page ResourcesPage check \"Weakness in Adaptability and Generalization\" spelled \"Weakness in Adaptability and Generalization\" by role heading \"Weakness in Adaptability and Generalization\"",
+          "why": "every page of ResourcesPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/team": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /careers, shares 57% of its layout and 0% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page TeamPage",
+        "page TeamPage opens ()",
+        "page TeamPage url-shapes /team",
+        "page TeamPage doors read, verify",
+        "page TeamPage settles 300",
+        "page TeamPage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 36,
+          "fact": "page TeamPage",
+          "why": "no other page read is enough like it (the closest, /careers, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 56,
+          "fact": "page TeamPage opens ()",
+          "why": "no other page read is enough like it (the closest, /careers, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 63,
+          "fact": "page TeamPage url-shapes /team",
+          "why": "no other page read is enough like it (the closest, /careers, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 36,
+          "fact": "page TeamPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 97,
+          "fact": "page TeamPage settles 300",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 42,
+          "fact": "page TeamPage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/team:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page TeamPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamElements.java",
+          "line": 40,
+          "fact": "page TeamPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/team:Sanjay Jain": {
+      "kind": "check",
+      "why": "every page of TeamPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page TeamPage loaded-when \"Sanjay Jain\"",
+        "page TeamPage check \"Sanjay Jain\" spelled \"Sanjay Jain\" by role heading \"Sanjay Jain\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 46,
+          "fact": "page TeamPage loaded-when \"Sanjay Jain\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamElements.java",
+          "line": 22,
+          "fact": "page TeamPage check \"Sanjay Jain\" spelled \"Sanjay Jain\" by role heading \"Sanjay Jain\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/team:Ashish Saxena": {
+      "kind": "check",
+      "why": "every page of TeamPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page TeamPage loaded-when \"Ashish Saxena\"",
+        "page TeamPage check \"Ashish Saxena\" spelled \"Ashish Saxena\" by role heading \"Ashish Saxena\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamPage.java",
+          "line": 46,
+          "fact": "page TeamPage loaded-when \"Ashish Saxena\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamElements.java",
+          "line": 26,
+          "fact": "page TeamPage check \"Ashish Saxena\" spelled \"Ashish Saxena\" by role heading \"Ashish Saxena\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/team:Denise Olivares": {
+      "kind": "check",
+      "why": "every page of TeamPage the crawl read showed it (1 page)",
+      "facts": [
+        "page TeamPage check \"Denise Olivares\" spelled \"Denise Olivares\" by role heading \"Denise Olivares\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamElements.java",
+          "line": 30,
+          "fact": "page TeamPage check \"Denise Olivares\" spelled \"Denise Olivares\" by role heading \"Denise Olivares\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/team:Samvit Jain": {
+      "kind": "check",
+      "why": "every page of TeamPage the crawl read showed it (1 page)",
+      "facts": [
+        "page TeamPage check \"Samvit Jain\" spelled \"Samvit Jain\" by role heading \"Samvit Jain\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/team/TeamElements.java",
+          "line": 34,
+          "fact": "page TeamPage check \"Samvit Jain\" spelled \"Samvit Jain\" by role heading \"Samvit Jain\"",
+          "why": "every page of TeamPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/ai-quality-infrastructure": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page AiQualityInfrastructurePage",
+        "page AiQualityInfrastructurePage opens ()",
+        "page AiQualityInfrastructurePage url-shapes /ai-quality-infrastructure",
+        "page AiQualityInfrastructurePage doors click, read, verify",
+        "page AiQualityInfrastructurePage settles 400",
+        "page AiQualityInfrastructurePage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 40,
+          "fact": "page AiQualityInfrastructurePage",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 61,
+          "fact": "page AiQualityInfrastructurePage opens ()",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 68,
+          "fact": "page AiQualityInfrastructurePage url-shapes /ai-quality-infrastructure",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 40,
+          "fact": "page AiQualityInfrastructurePage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 103,
+          "fact": "page AiQualityInfrastructurePage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 47,
+          "fact": "page AiQualityInfrastructurePage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:CONTACT_OUR_SUPPORT_TEAM_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"Contact Our Support Team\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element CONTACT_OUR_SUPPORT_TEAM_BUTTON role button \"Contact Our Support Team\"",
+        "page AiQualityInfrastructurePage click contactOurSupportTeam on CONTACT_OUR_SUPPORT_TEAM_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 54,
+          "fact": "page AiQualityInfrastructurePage element CONTACT_OUR_SUPPORT_TEAM_BUTTON role button \"Contact Our Support Team\"",
+          "why": "seen on /ai-quality-infrastructure: button \"Contact Our Support Team\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 26,
+          "fact": "page AiQualityInfrastructurePage click contactOurSupportTeam on CONTACT_OUR_SUPPORT_TEAM_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"Contact Our Support Team\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:WHAT_AI_SYSTEMS_CAN_YOU_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"What AI systems can you monitor?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element WHAT_AI_SYSTEMS_CAN_YOU_BUTTON role button \"What AI systems can you monitor?\"",
+        "page AiQualityInfrastructurePage click whatAiSystemsCanYou on WHAT_AI_SYSTEMS_CAN_YOU_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 58,
+          "fact": "page AiQualityInfrastructurePage element WHAT_AI_SYSTEMS_CAN_YOU_BUTTON role button \"What AI systems can you monitor?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"What AI systems can you monitor?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 35,
+          "fact": "page AiQualityInfrastructurePage click whatAiSystemsCanYou on WHAT_AI_SYSTEMS_CAN_YOU_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"What AI systems can you monitor?\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:HOW_DO_YOU_DETECT_HALLUCINATIONS_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"How do you detect hallucinations?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element HOW_DO_YOU_DETECT_HALLUCINATIONS_BUTTON role button \"How do you detect hallucinations?\"",
+        "page AiQualityInfrastructurePage click howDoYouDetectHallucinations on HOW_DO_YOU_DETECT_HALLUCINATIONS_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 62,
+          "fact": "page AiQualityInfrastructurePage element HOW_DO_YOU_DETECT_HALLUCINATIONS_BUTTON role button \"How do you detect hallucinations?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"How do you detect hallucinations?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 44,
+          "fact": "page AiQualityInfrastructurePage click howDoYouDetectHallucinations on HOW_DO_YOU_DETECT_HALLUCINATIONS_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"How do you detect hallucinations?\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:IS_THIS_COMPLIANT_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"Is this compliant with the EU AI Act?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element IS_THIS_COMPLIANT_BUTTON role button \"Is this compliant with the EU AI Act?\"",
+        "page AiQualityInfrastructurePage click isThisCompliant on IS_THIS_COMPLIANT_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 66,
+          "fact": "page AiQualityInfrastructurePage element IS_THIS_COMPLIANT_BUTTON role button \"Is this compliant with the EU AI Act?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"Is this compliant with the EU AI Act?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 53,
+          "fact": "page AiQualityInfrastructurePage click isThisCompliant on IS_THIS_COMPLIANT_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"Is this compliant with the EU AI Act?\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:HOW_IS_OUR_DATA_PROTECTED_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"How is our data protected?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element HOW_IS_OUR_DATA_PROTECTED_BUTTON role button \"How is our data protected?\"",
+        "page AiQualityInfrastructurePage click howIsOurDataProtected on HOW_IS_OUR_DATA_PROTECTED_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 70,
+          "fact": "page AiQualityInfrastructurePage element HOW_IS_OUR_DATA_PROTECTED_BUTTON role button \"How is our data protected?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"How is our data protected?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 62,
+          "fact": "page AiQualityInfrastructurePage click howIsOurDataProtected on HOW_IS_OUR_DATA_PROTECTED_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"How is our data protected?\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:CAN_WE_RUN_THIS_ON_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"Can we run this on-premise?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element CAN_WE_RUN_THIS_ON_BUTTON role button \"Can we run this on-premise?\"",
+        "page AiQualityInfrastructurePage click canWeRunThisOn on CAN_WE_RUN_THIS_ON_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 74,
+          "fact": "page AiQualityInfrastructurePage element CAN_WE_RUN_THIS_ON_BUTTON role button \"Can we run this on-premise?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"Can we run this on-premise?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 71,
+          "fact": "page AiQualityInfrastructurePage click canWeRunThisOn on CAN_WE_RUN_THIS_ON_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"Can we run this on-premise?\""
+        }
+      ]
+    },
+    "control:/ai-quality-infrastructure:WHEN_WILL_THE_PRODUCT_BE_BUTTON": {
+      "kind": "control",
+      "why": "seen on /ai-quality-infrastructure: button \"When will the product be generally available?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page AiQualityInfrastructurePage element WHEN_WILL_THE_PRODUCT_BE_BUTTON role button \"When will the product be generally available?\"",
+        "page AiQualityInfrastructurePage click whenWillTheProductBe on WHEN_WILL_THE_PRODUCT_BE_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 78,
+          "fact": "page AiQualityInfrastructurePage element WHEN_WILL_THE_PRODUCT_BE_BUTTON role button \"When will the product be generally available?\"",
+          "why": "seen on /ai-quality-infrastructure: button \"When will the product be generally available?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/actions/AiQualityInfrastructureClickActions.java",
+          "line": 80,
+          "fact": "page AiQualityInfrastructurePage click whenWillTheProductBe on WHEN_WILL_THE_PRODUCT_BE_BUTTON",
+          "why": "seen on /ai-quality-infrastructure: button \"When will the product be generally available?\""
+        }
+      ]
+    },
+    "structure:/ai-quality-infrastructure:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page AiQualityInfrastructurePage structure MAIN_HEADING xpath //h1",
+        "page AiQualityInfrastructurePage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 48,
+          "fact": "page AiQualityInfrastructurePage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 51,
+          "fact": "page AiQualityInfrastructurePage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/ai-quality-infrastructure:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page AiQualityInfrastructurePage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 50,
+          "fact": "page AiQualityInfrastructurePage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:AI Quality Infrastructure (AIQI)": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page AiQualityInfrastructurePage loaded-when \"AI Quality Infrastructure (AIQI)\"",
+        "page AiQualityInfrastructurePage check \"AI Quality Infrastructure (AIQI)\" spelled \"AI Quality Infrastructure (AIQI)\" by role heading \"AI Quality Infrastructure (AIQI)\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructurePage.java",
+          "line": 51,
+          "fact": "page AiQualityInfrastructurePage loaded-when \"AI Quality Infrastructure (AIQI)\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 22,
+          "fact": "page AiQualityInfrastructurePage check \"AI Quality Infrastructure (AIQI)\" spelled \"AI Quality Infrastructure (AIQI)\" by role heading \"AI Quality Infrastructure (AIQI)\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:Common Barriers to Robust AI Adoption": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)",
+      "facts": [
+        "page AiQualityInfrastructurePage check \"Common Barriers to Robust AI Adoption\" spelled \"Common Barriers to Robust AI Adoption\" by role heading \"Common Barriers to Robust AI Adoption\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 26,
+          "fact": "page AiQualityInfrastructurePage check \"Common Barriers to Robust AI Adoption\" spelled \"Common Barriers to Robust AI Adoption\" by role heading \"Common Barriers to Robust AI Adoption\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:Hallucinations": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)",
+      "facts": [
+        "page AiQualityInfrastructurePage check \"Hallucinations\" spelled \"Hallucinations\" by role heading \"Hallucinations\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 30,
+          "fact": "page AiQualityInfrastructurePage check \"Hallucinations\" spelled \"Hallucinations\" by role heading \"Hallucinations\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:Bias and unfair outcomes": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)",
+      "facts": [
+        "page AiQualityInfrastructurePage check \"Bias and unfair outcomes\" spelled \"Bias and unfair outcomes\" by role heading \"Bias and unfair outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 34,
+          "fact": "page AiQualityInfrastructurePage check \"Bias and unfair outcomes\" spelled \"Bias and unfair outcomes\" by role heading \"Bias and unfair outcomes\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:Non-determinism": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)",
+      "facts": [
+        "page AiQualityInfrastructurePage check \"Non-determinism\" spelled \"Non-determinism\" by role heading \"Non-determinism\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 38,
+          "fact": "page AiQualityInfrastructurePage check \"Non-determinism\" spelled \"Non-determinism\" by role heading \"Non-determinism\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/ai-quality-infrastructure:Production drift": {
+      "kind": "check",
+      "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)",
+      "facts": [
+        "page AiQualityInfrastructurePage check \"Production drift\" spelled \"Production drift\" by role heading \"Production drift\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/aiqualityinfrastructure/AiQualityInfrastructureElements.java",
+          "line": 42,
+          "fact": "page AiQualityInfrastructurePage check \"Production drift\" spelled \"Production drift\" by role heading \"Production drift\"",
+          "why": "every page of AiQualityInfrastructurePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/service-contracts-intelligence": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /nori, shares 23% of its layout and 4% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page ServiceContractsIntelligencePage",
+        "page ServiceContractsIntelligencePage opens ()",
+        "page ServiceContractsIntelligencePage url-shapes /service-contracts-intelligence",
+        "page ServiceContractsIntelligencePage doors click, read, verify",
+        "page ServiceContractsIntelligencePage settles 100",
+        "page ServiceContractsIntelligencePage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 41,
+          "fact": "page ServiceContractsIntelligencePage",
+          "why": "no other page read is enough like it (the closest, /nori, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 62,
+          "fact": "page ServiceContractsIntelligencePage opens ()",
+          "why": "no other page read is enough like it (the closest, /nori, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 69,
+          "fact": "page ServiceContractsIntelligencePage url-shapes /service-contracts-intelligence",
+          "why": "no other page read is enough like it (the closest, /nori, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 41,
+          "fact": "page ServiceContractsIntelligencePage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 104,
+          "fact": "page ServiceContractsIntelligencePage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 48,
+          "fact": "page ServiceContractsIntelligencePage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:CONTACT_SALES_FOR_PRICING_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"Contact Sales For Pricing\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element CONTACT_SALES_FOR_PRICING_BUTTON role button \"Contact Sales For Pricing\"",
+        "page ServiceContractsIntelligencePage click contactSalesForPricing on CONTACT_SALES_FOR_PRICING_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 53,
+          "fact": "page ServiceContractsIntelligencePage element CONTACT_SALES_FOR_PRICING_BUTTON role button \"Contact Sales For Pricing\"",
+          "why": "seen on /service-contracts-intelligence: button \"Contact Sales For Pricing\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 26,
+          "fact": "page ServiceContractsIntelligencePage click contactSalesForPricing on CONTACT_SALES_FOR_PRICING_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"Contact Sales For Pricing\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:CONTACT_OUR_SUPPORT_TEAM_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"Contact Our Support Team\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element CONTACT_OUR_SUPPORT_TEAM_BUTTON role button \"Contact Our Support Team\"",
+        "page ServiceContractsIntelligencePage click contactOurSupportTeam on CONTACT_OUR_SUPPORT_TEAM_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 57,
+          "fact": "page ServiceContractsIntelligencePage element CONTACT_OUR_SUPPORT_TEAM_BUTTON role button \"Contact Our Support Team\"",
+          "why": "seen on /service-contracts-intelligence: button \"Contact Our Support Team\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 35,
+          "fact": "page ServiceContractsIntelligencePage click contactOurSupportTeam on CONTACT_OUR_SUPPORT_TEAM_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"Contact Our Support Team\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:HOW_LONG_DOES_IT_TAKE_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"How long does it take to analyze a contract?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element HOW_LONG_DOES_IT_TAKE_BUTTON role button \"How long does it take to analyze a contract?\"",
+        "page ServiceContractsIntelligencePage click howLongDoesItTake on HOW_LONG_DOES_IT_TAKE_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 63,
+          "fact": "page ServiceContractsIntelligencePage element HOW_LONG_DOES_IT_TAKE_BUTTON role button \"How long does it take to analyze a contract?\"",
+          "why": "seen on /service-contracts-intelligence: button \"How long does it take to analyze a contract?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 44,
+          "fact": "page ServiceContractsIntelligencePage click howLongDoesItTake on HOW_LONG_DOES_IT_TAKE_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"How long does it take to analyze a contract?\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:WHAT_TYPES_OF_CONTRACTS_DOES_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"What types of contracts does SCI support?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element WHAT_TYPES_OF_CONTRACTS_DOES_BUTTON role button \"What types of contracts does SCI support?\"",
+        "page ServiceContractsIntelligencePage click whatTypesOfContractsDoes on WHAT_TYPES_OF_CONTRACTS_DOES_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 67,
+          "fact": "page ServiceContractsIntelligencePage element WHAT_TYPES_OF_CONTRACTS_DOES_BUTTON role button \"What types of contracts does SCI support?\"",
+          "why": "seen on /service-contracts-intelligence: button \"What types of contracts does SCI support?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 53,
+          "fact": "page ServiceContractsIntelligencePage click whatTypesOfContractsDoes on WHAT_TYPES_OF_CONTRACTS_DOES_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"What types of contracts does SCI support?\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:HOW_ACCURATE_IS_THE_AI_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"How accurate is the AI extraction?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element HOW_ACCURATE_IS_THE_AI_BUTTON role button \"How accurate is the AI extraction?\"",
+        "page ServiceContractsIntelligencePage click howAccurateIsTheAi on HOW_ACCURATE_IS_THE_AI_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 71,
+          "fact": "page ServiceContractsIntelligencePage element HOW_ACCURATE_IS_THE_AI_BUTTON role button \"How accurate is the AI extraction?\"",
+          "why": "seen on /service-contracts-intelligence: button \"How accurate is the AI extraction?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 62,
+          "fact": "page ServiceContractsIntelligencePage click howAccurateIsTheAi on HOW_ACCURATE_IS_THE_AI_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"How accurate is the AI extraction?\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:IS_MY_CONTRACT_DATA_SECURE_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"Is my contract data secure?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element IS_MY_CONTRACT_DATA_SECURE_BUTTON role button \"Is my contract data secure?\"",
+        "page ServiceContractsIntelligencePage click isMyContractDataSecure on IS_MY_CONTRACT_DATA_SECURE_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 75,
+          "fact": "page ServiceContractsIntelligencePage element IS_MY_CONTRACT_DATA_SECURE_BUTTON role button \"Is my contract data secure?\"",
+          "why": "seen on /service-contracts-intelligence: button \"Is my contract data secure?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 71,
+          "fact": "page ServiceContractsIntelligencePage click isMyContractDataSecure on IS_MY_CONTRACT_DATA_SECURE_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"Is my contract data secure?\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:CAN_I_INTEGRATE_WITH_MY_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"Can I integrate with my existing CRM?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element CAN_I_INTEGRATE_WITH_MY_BUTTON role button \"Can I integrate with my existing CRM?\"",
+        "page ServiceContractsIntelligencePage click canIIntegrateWithMy on CAN_I_INTEGRATE_WITH_MY_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 79,
+          "fact": "page ServiceContractsIntelligencePage element CAN_I_INTEGRATE_WITH_MY_BUTTON role button \"Can I integrate with my existing CRM?\"",
+          "why": "seen on /service-contracts-intelligence: button \"Can I integrate with my existing CRM?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 80,
+          "fact": "page ServiceContractsIntelligencePage click canIIntegrateWithMy on CAN_I_INTEGRATE_WITH_MY_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"Can I integrate with my existing CRM?\""
+        }
+      ]
+    },
+    "control:/service-contracts-intelligence:WHAT_HAPPENS_AFTER_THE_FREE_BUTTON": {
+      "kind": "control",
+      "why": "seen on /service-contracts-intelligence: button \"What happens after the free trial?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ServiceContractsIntelligencePage element WHAT_HAPPENS_AFTER_THE_FREE_BUTTON role button \"What happens after the free trial?\"",
+        "page ServiceContractsIntelligencePage click whatHappensAfterTheFree on WHAT_HAPPENS_AFTER_THE_FREE_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 83,
+          "fact": "page ServiceContractsIntelligencePage element WHAT_HAPPENS_AFTER_THE_FREE_BUTTON role button \"What happens after the free trial?\"",
+          "why": "seen on /service-contracts-intelligence: button \"What happens after the free trial?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/actions/ServiceContractsIntelligenceClickActions.java",
+          "line": 89,
+          "fact": "page ServiceContractsIntelligencePage click whatHappensAfterTheFree on WHAT_HAPPENS_AFTER_THE_FREE_BUTTON",
+          "why": "seen on /service-contracts-intelligence: button \"What happens after the free trial?\""
+        }
+      ]
+    },
+    "structure:/service-contracts-intelligence:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page ServiceContractsIntelligencePage structure MAIN_HEADING xpath //h1",
+        "page ServiceContractsIntelligencePage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 47,
+          "fact": "page ServiceContractsIntelligencePage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 52,
+          "fact": "page ServiceContractsIntelligencePage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/service-contracts-intelligence:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page ServiceContractsIntelligencePage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 49,
+          "fact": "page ServiceContractsIntelligencePage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:Service Contract Intelligence (SCI)": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page ServiceContractsIntelligencePage loaded-when \"Service Contract Intelligence (SCI)\"",
+        "page ServiceContractsIntelligencePage check \"Service Contract Intelligence (SCI)\" spelled \"Service Contract Intelligence (SCI)\" by role heading \"Service Contract Intelligence (SCI)\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligencePage.java",
+          "line": 52,
+          "fact": "page ServiceContractsIntelligencePage loaded-when \"Service Contract Intelligence (SCI)\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 22,
+          "fact": "page ServiceContractsIntelligencePage check \"Service Contract Intelligence (SCI)\" spelled \"Service Contract Intelligence (SCI)\" by role heading \"Service Contract Intelligence (SCI)\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:Two Disconnected Worlds": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)",
+      "facts": [
+        "page ServiceContractsIntelligencePage check \"Two Disconnected Worlds\" spelled \"Two Disconnected Worlds\" by role heading \"Two Disconnected Worlds\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 26,
+          "fact": "page ServiceContractsIntelligencePage check \"Two Disconnected Worlds\" spelled \"Two Disconnected Worlds\" by role heading \"Two Disconnected Worlds\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:Service Contracts": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)",
+      "facts": [
+        "page ServiceContractsIntelligencePage check \"Service Contracts\" spelled \"Service Contracts\" by role heading \"Service Contracts\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 30,
+          "fact": "page ServiceContractsIntelligencePage check \"Service Contracts\" spelled \"Service Contracts\" by role heading \"Service Contracts\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:Billing & Operations": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)",
+      "facts": [
+        "page ServiceContractsIntelligencePage check \"Billing & Operations\" spelled \"Billing & Operations\" by role heading \"Billing & Operations\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 34,
+          "fact": "page ServiceContractsIntelligencePage check \"Billing & Operations\" spelled \"Billing & Operations\" by role heading \"Billing & Operations\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:SCI Connects Two Disconnected Worlds": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)",
+      "facts": [
+        "page ServiceContractsIntelligencePage check \"SCI Connects Two Disconnected Worlds\" spelled \"SCI Connects Two Disconnected Worlds\" by role heading \"SCI Connects Two Disconnected Worlds\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 38,
+          "fact": "page ServiceContractsIntelligencePage check \"SCI Connects Two Disconnected Worlds\" spelled \"SCI Connects Two Disconnected Worlds\" by role heading \"SCI Connects Two Disconnected Worlds\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/service-contracts-intelligence:Contract": {
+      "kind": "check",
+      "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)",
+      "facts": [
+        "page ServiceContractsIntelligencePage check \"Contract\" spelled \"Contract\" by role heading \"Contract\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/servicecontracts/ServiceContractsIntelligenceElements.java",
+          "line": 42,
+          "fact": "page ServiceContractsIntelligencePage check \"Contract\" spelled \"Contract\" by role heading \"Contract\"",
+          "why": "every page of ServiceContractsIntelligencePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/nori": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page NoriPage",
+        "page NoriPage opens ()",
+        "page NoriPage url-shapes /nori",
+        "page NoriPage doors click, read, verify",
+        "page NoriPage settles 100",
+        "page NoriPage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 38,
+          "fact": "page NoriPage",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 59,
+          "fact": "page NoriPage opens ()",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 66,
+          "fact": "page NoriPage url-shapes /nori",
+          "why": "no other page read is enough like it (the closest, /service-contracts-intelligence, shares 23% of its layout and 4% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 38,
+          "fact": "page NoriPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 100,
+          "fact": "page NoriPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 45,
+          "fact": "page NoriPage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/nori:WHAT_POLICIES_DOES_NORI_READ_BUTTON": {
+      "kind": "control",
+      "why": "seen on /nori: button \"What policies does Nori read?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page NoriPage element WHAT_POLICIES_DOES_NORI_READ_BUTTON role button \"What policies does Nori read?\"",
+        "page NoriPage click whatPoliciesDoesNoriRead on WHAT_POLICIES_DOES_NORI_READ_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 50,
+          "fact": "page NoriPage element WHAT_POLICIES_DOES_NORI_READ_BUTTON role button \"What policies does Nori read?\"",
+          "why": "seen on /nori: button \"What policies does Nori read?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/actions/NoriClickActions.java",
+          "line": 26,
+          "fact": "page NoriPage click whatPoliciesDoesNoriRead on WHAT_POLICIES_DOES_NORI_READ_BUTTON",
+          "why": "seen on /nori: button \"What policies does Nori read?\""
+        }
+      ]
+    },
+    "control:/nori:HOW_DO_I_GET_BUTTON": {
+      "kind": "control",
+      "why": "seen on /nori: button \"How do I get an account?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page NoriPage element HOW_DO_I_GET_BUTTON role button \"How do I get an account?\"",
+        "page NoriPage click howDoIGet on HOW_DO_I_GET_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 54,
+          "fact": "page NoriPage element HOW_DO_I_GET_BUTTON role button \"How do I get an account?\"",
+          "why": "seen on /nori: button \"How do I get an account?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/actions/NoriClickActions.java",
+          "line": 35,
+          "fact": "page NoriPage click howDoIGet on HOW_DO_I_GET_BUTTON",
+          "why": "seen on /nori: button \"How do I get an account?\""
+        }
+      ]
+    },
+    "control:/nori:WHAT_HAPPENS_TO_PERSONAL_DETAILS_BUTTON": {
+      "kind": "control",
+      "why": "seen on /nori: button \"What happens to personal details in a policy?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page NoriPage element WHAT_HAPPENS_TO_PERSONAL_DETAILS_BUTTON role button \"What happens to personal details in a policy?\"",
+        "page NoriPage click whatHappensToPersonalDetails on WHAT_HAPPENS_TO_PERSONAL_DETAILS_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 58,
+          "fact": "page NoriPage element WHAT_HAPPENS_TO_PERSONAL_DETAILS_BUTTON role button \"What happens to personal details in a policy?\"",
+          "why": "seen on /nori: button \"What happens to personal details in a policy?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/actions/NoriClickActions.java",
+          "line": 44,
+          "fact": "page NoriPage click whatHappensToPersonalDetails on WHAT_HAPPENS_TO_PERSONAL_DETAILS_BUTTON",
+          "why": "seen on /nori: button \"What happens to personal details in a policy?\""
+        }
+      ]
+    },
+    "control:/nori:DOES_NORI_GIVE_LEGAL_ADVICE_BUTTON": {
+      "kind": "control",
+      "why": "seen on /nori: button \"Does Nori give legal advice?\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page NoriPage element DOES_NORI_GIVE_LEGAL_ADVICE_BUTTON role button \"Does Nori give legal advice?\"",
+        "page NoriPage click doesNoriGiveLegalAdvice on DOES_NORI_GIVE_LEGAL_ADVICE_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 62,
+          "fact": "page NoriPage element DOES_NORI_GIVE_LEGAL_ADVICE_BUTTON role button \"Does Nori give legal advice?\"",
+          "why": "seen on /nori: button \"Does Nori give legal advice?\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/actions/NoriClickActions.java",
+          "line": 53,
+          "fact": "page NoriPage click doesNoriGiveLegalAdvice on DOES_NORI_GIVE_LEGAL_ADVICE_BUTTON",
+          "why": "seen on /nori: button \"Does Nori give legal advice?\""
+        }
+      ]
+    },
+    "structure:/nori:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page NoriPage structure MAIN_HEADING xpath //h1",
+        "page NoriPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 44,
+          "fact": "page NoriPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 49,
+          "fact": "page NoriPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/nori:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page NoriPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 46,
+          "fact": "page NoriPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/nori:Nori": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page NoriPage loaded-when \"Nori\"",
+        "page NoriPage check \"Nori\" spelled \"Nori\" by role heading \"Nori\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriPage.java",
+          "line": 49,
+          "fact": "page NoriPage loaded-when \"Nori\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 22,
+          "fact": "page NoriPage check \"Nori\" spelled \"Nori\" by role heading \"Nori\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/nori:The fine print, in plain language": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page)",
+      "facts": [
+        "page NoriPage check \"The fine print, in plain language\" spelled \"The fine print, in plain language\" by role heading \"The fine print, in plain language\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 24,
+          "fact": "page NoriPage check \"The fine print, in plain language\" spelled \"The fine print, in plain language\" by role heading \"The fine print, in plain language\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/nori:Compare two policies": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page)",
+      "facts": [
+        "page NoriPage check \"Compare two policies\" spelled \"Compare two policies\" by role heading \"Compare two policies\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 28,
+          "fact": "page NoriPage check \"Compare two policies\" spelled \"Compare two policies\" by role heading \"Compare two policies\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/nori:Fine print": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page)",
+      "facts": [
+        "page NoriPage check \"Fine print\" spelled \"Fine print\" by role heading \"Fine print\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 32,
+          "fact": "page NoriPage check \"Fine print\" spelled \"Fine print\" by role heading \"Fine print\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/nori:What you pay": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page)",
+      "facts": [
+        "page NoriPage check \"What you pay\" spelled \"What you pay\" by role heading \"What you pay\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 35,
+          "fact": "page NoriPage check \"What you pay\" spelled \"What you pay\" by role heading \"What you pay\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/nori:Coverage": {
+      "kind": "check",
+      "why": "every page of NoriPage the crawl read showed it (1 page)",
+      "facts": [
+        "page NoriPage check \"Coverage\" spelled \"Coverage\" by role heading \"Coverage\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/nori/NoriElements.java",
+          "line": 39,
+          "fact": "page NoriPage check \"Coverage\" spelled \"Coverage\" by role heading \"Coverage\"",
+          "why": "every page of NoriPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/careers": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /team, shares 57% of its layout and 0% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page CareersPage",
+        "page CareersPage opens ()",
+        "page CareersPage url-shapes /careers",
+        "page CareersPage doors click, read, verify",
+        "page CareersPage settles 100",
+        "page CareersPage title is \"GreenSand AI\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 37,
+          "fact": "page CareersPage",
+          "why": "no other page read is enough like it (the closest, /team, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 58,
+          "fact": "page CareersPage opens ()",
+          "why": "no other page read is enough like it (the closest, /team, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 65,
+          "fact": "page CareersPage url-shapes /careers",
+          "why": "no other page read is enough like it (the closest, /team, shares 57% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 37,
+          "fact": "page CareersPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 100,
+          "fact": "page CareersPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 44,
+          "fact": "page CareersPage title is \"GreenSand AI\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/careers:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page CareersPage structure MAIN_HEADING xpath //h1",
+        "page CareersPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersElements.java",
+          "line": 29,
+          "fact": "page CareersPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 48,
+          "fact": "page CareersPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/careers:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page CareersPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersElements.java",
+          "line": 31,
+          "fact": "page CareersPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/careers:Join Our Team": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page CareersPage loaded-when \"Join Our Team\"",
+        "page CareersPage check \"Join Our Team\" spelled \"Join Our Team\" by role heading \"Join Our Team\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersPage.java",
+          "line": 48,
+          "fact": "page CareersPage loaded-when \"Join Our Team\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersElements.java",
+          "line": 23,
+          "fact": "page CareersPage check \"Join Our Team\" spelled \"Join Our Team\" by role heading \"Join Our Team\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "link:/careers->/jobs/*": {
+      "kind": "link",
+      "why": "seen on /careers: \"Founding Head of Product Management & Business Development Remote (U.S. based p…\" (/jobs/head-of-product)",
+      "facts": [
+        "page CareersPage links-to JobPage clicking getJobLink",
+        "page CareersPage helper getJobLink href \"/jobs/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/actions/CareersClickActions.java",
+          "line": 29,
+          "fact": "page CareersPage links-to JobPage clicking getJobLink",
+          "why": "seen on /careers: \"Founding Head of Product Management & Business Development Remote (U.S. based p…\" (/jobs/head-of-product)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/careers/CareersElements.java",
+          "line": 64,
+          "fact": "page CareersPage helper getJobLink href \"/jobs/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\"",
+          "why": "seen on /careers: \"Founding Head of Product Management & Business Development Remote (U.S. based p…\" (/jobs/head-of-product); its address holds name"
+        }
+      ]
+    },
+    "type:/jobs/*": {
+      "kind": "type",
+      "why": "its 2 pages read look alike (layout 92% the same, headings 12%) and share the address pattern /jobs/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison) [rules: family-by-address; listing-folder x1]",
+      "facts": [
+        "page JobPage",
+        "page JobPage opens (name)",
+        "page JobPage url-shapes /jobs/*",
+        "page JobPage read /jobs/founding-engineer | /jobs/head-of-product",
+        "page JobPage doors click, read, verify",
+        "page JobPage settles 100"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        },
+        {
+          "url": "https://greensand.ai/jobs/head-of-product",
+          "snapshot": "crawl/pages/jobs/head-of-product.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 39,
+          "fact": "page JobPage",
+          "why": "its 2 pages read look alike (layout 92% the same, headings 12%) and share the address pattern /jobs/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison) [rules: family-by-address; listing-folder x1]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 80,
+          "fact": "page JobPage opens (name)",
+          "why": "its 2 pages read look alike (layout 92% the same, headings 12%) and share the address pattern /jobs/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison) [rules: family-by-address; listing-folder x1]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 48,
+          "fact": "page JobPage url-shapes /jobs/*",
+          "why": "its 2 pages read look alike (layout 92% the same, headings 12%) and share the address pattern /jobs/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison) [rules: family-by-address; listing-folder x1]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 53,
+          "fact": "page JobPage read /jobs/founding-engineer | /jobs/head-of-product",
+          "why": "its 2 pages read look alike (layout 92% the same, headings 12%) and share the address pattern /jobs/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison) [rules: family-by-address; listing-folder x1]"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 39,
+          "fact": "page JobPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 121,
+          "fact": "page JobPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        }
+      ]
+    },
+    "control:/jobs/*:GO_BACK_TO_JOBS_LIST_BUTTON": {
+      "kind": "control",
+      "why": "seen on /jobs/founding-engineer: button \"Go back to jobs list\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page JobPage element GO_BACK_TO_JOBS_LIST_BUTTON role button \"Go back to jobs list\"",
+        "page JobPage click goBackToJobsList on GO_BACK_TO_JOBS_LIST_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobElements.java",
+          "line": 34,
+          "fact": "page JobPage element GO_BACK_TO_JOBS_LIST_BUTTON role button \"Go back to jobs list\"",
+          "why": "seen on /jobs/founding-engineer: button \"Go back to jobs list\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/actions/JobClickActions.java",
+          "line": 26,
+          "fact": "page JobPage click goBackToJobsList on GO_BACK_TO_JOBS_LIST_BUTTON",
+          "why": "seen on /jobs/founding-engineer: button \"Go back to jobs list\""
+        }
+      ]
+    },
+    "control:/jobs/*:APPLY_FOR_THIS_POSITION_BUTTON": {
+      "kind": "control",
+      "why": "seen on /jobs/founding-engineer: button \"Apply for this Position\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page JobPage element APPLY_FOR_THIS_POSITION_BUTTON role button \"Apply for this Position\"",
+        "page JobPage click applyForThisPosition on APPLY_FOR_THIS_POSITION_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobElements.java",
+          "line": 38,
+          "fact": "page JobPage element APPLY_FOR_THIS_POSITION_BUTTON role button \"Apply for this Position\"",
+          "why": "seen on /jobs/founding-engineer: button \"Apply for this Position\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/actions/JobClickActions.java",
+          "line": 35,
+          "fact": "page JobPage click applyForThisPosition on APPLY_FOR_THIS_POSITION_BUTTON",
+          "why": "seen on /jobs/founding-engineer: button \"Apply for this Position\""
+        }
+      ]
+    },
+    "structure:/jobs/*:main-region": {
+      "kind": "structure",
+      "why": "each of its 2 pages read shows a main region",
+      "facts": [
+        "page JobPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        },
+        {
+          "url": "https://greensand.ai/jobs/head-of-product",
+          "snapshot": "crawl/pages/jobs/head-of-product.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobElements.java",
+          "line": 30,
+          "fact": "page JobPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "each of its 2 pages read shows a main region"
+        }
+      ]
+    },
+    "check:/jobs/*:About Us": {
+      "kind": "check",
+      "why": "every page of JobPage the crawl read showed it (2 pages); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page JobPage loaded-when \"About Us\"",
+        "page JobPage check \"About Us\" spelled \"About Us\" by role heading \"About Us\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        },
+        {
+          "url": "https://greensand.ai/jobs/head-of-product",
+          "snapshot": "crawl/pages/jobs/head-of-product.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 67,
+          "fact": "page JobPage loaded-when \"About Us\"",
+          "why": "every page of JobPage the crawl read showed it (2 pages); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobElements.java",
+          "line": 22,
+          "fact": "page JobPage check \"About Us\" spelled \"About Us\" by role heading \"About Us\"",
+          "why": "every page of JobPage the crawl read showed it (2 pages)"
+        }
+      ]
+    },
+    "check:/jobs/*:Apply Now": {
+      "kind": "check",
+      "why": "every page of JobPage the crawl read showed it (2 pages); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page JobPage loaded-when \"Apply Now\"",
+        "page JobPage check \"Apply Now\" spelled \"Apply Now\" by role heading \"Apply Now\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        },
+        {
+          "url": "https://greensand.ai/jobs/head-of-product",
+          "snapshot": "crawl/pages/jobs/head-of-product.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobPage.java",
+          "line": 67,
+          "fact": "page JobPage loaded-when \"Apply Now\"",
+          "why": "every page of JobPage the crawl read showed it (2 pages); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/job/JobElements.java",
+          "line": 25,
+          "fact": "page JobPage check \"Apply Now\" spelled \"Apply Now\" by role heading \"Apply Now\"",
+          "why": "every page of JobPage the crawl read showed it (2 pages)"
+        }
+      ]
+    },
+    "run:timings": {
+      "kind": "run",
+      "why": "each page load timed: the same rows in every framework",
+      "facts": [
+        "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/core/Timings.java",
+          "line": 42,
+          "fact": "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow",
+          "why": "each page load timed: the same rows in every framework"
+        }
+      ]
+    },
+    "run:api-timings": {
+      "kind": "run",
+      "why": "each API call timed: the same rows in every framework",
+      "facts": [
+        "run api timings columns test,call,status,ms,previous_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/core/Timings.java",
+          "line": 52,
+          "fact": "run api timings columns test,call,status,ms,previous_ms,slow",
+          "why": "each API call timed: the same rows in every framework"
+        }
+      ]
+    },
+    "menu:header:/products/ai-quality-infrastructure": {
+      "kind": "menu",
+      "why": "a header link seen on /, inside a dropdown",
+      "facts": [
+        "menu aiQualityInfrastructure -> AiQualityInfrastructurePage clicks /products/ai-quality-infrastructure opening PRODUCTS_MENU(click)"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 43,
+          "fact": "menu aiQualityInfrastructure -> AiQualityInfrastructurePage clicks /products/ai-quality-infrastructure opening PRODUCTS_MENU(click)",
+          "why": "a header link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/products/ai-quality-infrastructure": {
+      "kind": "menu-link",
+      "why": "a header link seen on /, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header AI_QUALITY_INFRASTRUCTURE_LINK at /products/ai-quality-infrastructure xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/products/ai-quality-infrastructure']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 26,
+          "fact": "menu header AI_QUALITY_INFRASTRUCTURE_LINK at /products/ai-quality-infrastructure xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/products/ai-quality-infrastructure']",
+          "why": "a header link seen on /, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/service-contracts-intelligence": {
+      "kind": "menu",
+      "why": "a header link seen on /, inside a dropdown",
+      "facts": [
+        "menu serviceContractsIntelligence -> ServiceContractsIntelligencePage clicks /service-contracts-intelligence opening PRODUCTS_MENU(click)"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 53,
+          "fact": "menu serviceContractsIntelligence -> ServiceContractsIntelligencePage clicks /service-contracts-intelligence opening PRODUCTS_MENU(click)",
+          "why": "a header link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/service-contracts-intelligence": {
+      "kind": "menu-link",
+      "why": "a header link seen on /, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header SERVICE_CONTRACT_INTELLIGENCE_LINK at /service-contracts-intelligence xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/service-contracts-intelligence']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 33,
+          "fact": "menu header SERVICE_CONTRACT_INTELLIGENCE_LINK at /service-contracts-intelligence xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/service-contracts-intelligence']",
+          "why": "a header link seen on /, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/nori": {
+      "kind": "menu",
+      "why": "a header link seen on /, inside a dropdown",
+      "facts": [
+        "menu nori -> NoriPage clicks /nori opening PRODUCTS_MENU(click)"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 60,
+          "fact": "menu nori -> NoriPage clicks /nori opening PRODUCTS_MENU(click)",
+          "why": "a header link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/nori": {
+      "kind": "menu-link",
+      "why": "a header link seen on /, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header INSURANCE_POLICY_INTELLIGENCE_LINK at /nori xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/nori']"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 37,
+          "fact": "menu header INSURANCE_POLICY_INTELLIGENCE_LINK at /nori xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/nori']",
+          "why": "a header link seen on /, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/team": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu team -> TeamPage clicks /team"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 67,
+          "fact": "menu team -> TeamPage clicks /team",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/team": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header TEAM_LINK at /team role link \"Team\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 40,
+          "fact": "menu header TEAM_LINK at /team role link \"Team\"",
+          "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/careers": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu careers -> CareersPage clicks /careers"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 74,
+          "fact": "menu careers -> CareersPage clicks /careers",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/careers": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header CAREERS_LINK at /careers role link \"Careers\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 43,
+          "fact": "menu header CAREERS_LINK at /careers role link \"Careers\"",
+          "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/resources": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu resources -> ResourcesPage clicks /resources"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 81,
+          "fact": "menu resources -> ResourcesPage clicks /resources",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/resources": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header RESOURCES_LINK at /resources role link \"Resources\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 46,
+          "fact": "menu header RESOURCES_LINK at /resources role link \"Resources\"",
+          "why": "a header link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/": {
+      "kind": "menu",
+      "why": "a header link seen on /resources",
+      "facts": [
+        "menu home -> HomePage clicks /"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 88,
+          "fact": "menu home -> HomePage clicks /",
+          "why": "a header link seen on /resources"
+        }
+      ]
+    },
+    "menu-link:header:/": {
+      "kind": "menu-link",
+      "why": "a header link seen on /resources; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header GREEN_SAND_AI_CONTRACT_INTELLIGENCE_LINK at / role link \"GreenSand AI Contract Intelligence\""
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/pages/header/HeaderElements.java",
+          "line": 49,
+          "fact": "menu header GREEN_SAND_AI_CONTRACT_INTELLIGENCE_LINK at / role link \"GreenSand AI Contract Intelligence\"",
+          "why": "a header link seen on /resources; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "test:smoke:/": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke HomePage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 43,
+          "fact": "test smoke HomePage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/resources": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke ResourcesPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 51,
+          "fact": "test smoke ResourcesPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/team": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke TeamPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/team",
+          "snapshot": "crawl/pages/team.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 59,
+          "fact": "test smoke TeamPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/ai-quality-infrastructure": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke AiQualityInfrastructurePage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 67,
+          "fact": "test smoke AiQualityInfrastructurePage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/service-contracts-intelligence": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke ServiceContractsIntelligencePage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 75,
+          "fact": "test smoke ServiceContractsIntelligencePage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/nori": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke NoriPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 83,
+          "fact": "test smoke NoriPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/careers": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke CareersPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 91,
+          "fact": "test smoke CareersPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/jobs/*": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 2 of 2 crawled examples",
+      "facts": [
+        "test smoke JobPage opens 2 of 2 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/jobs/founding-engineer",
+          "snapshot": "crawl/pages/jobs/founding-engineer.html"
+        },
+        {
+          "url": "https://greensand.ai/jobs/head-of-product",
+          "snapshot": "crawl/pages/jobs/head-of-product.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 94,
+          "fact": "test smoke JobPage opens 2 of 2 proof headings",
+          "why": "every page type gets a smoke test; it opens 2 of 2 crawled examples"
+        }
+      ]
+    },
+    "test:navigation:/careers#0": {
+      "kind": "test",
+      "why": "a link a visitor can click, seen on /careers: \"Founding Head of Product Management & Business Development Remote (U.S. based p…\"",
+      "facts": [
+        "test navigation CareersPage() -> any JobPage then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/NavigationTest.java",
+          "line": 59,
+          "fact": "test navigation CareersPage() -> any JobPage then loaded",
+          "why": "a link a visitor can click, seen on /careers: \"Founding Head of Product Management & Business Development Remote (U.S. based p…\""
+        }
+      ]
+    },
+    "test:menu:header:/products/ai-quality-infrastructure": {
+      "kind": "test",
+      "why": "the header link \"AI Quality Infrastructure\", inside a dropdown: opened, then followed",
+      "facts": [
+        "test menu dropdown HomePage() aiQualityInfrastructure then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/MenuTest.java",
+          "line": 30,
+          "fact": "test menu dropdown HomePage() aiQualityInfrastructure then loaded",
+          "why": "the header link \"AI Quality Infrastructure\", inside a dropdown: opened, then followed"
+        }
+      ]
+    },
+    "test:menu:header:/service-contracts-intelligence": {
+      "kind": "test",
+      "why": "the header link \"Service Contract Intelligence\", inside a dropdown: opened, then followed",
+      "facts": [
+        "test menu dropdown HomePage() serviceContractsIntelligence then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/MenuTest.java",
+          "line": 40,
+          "fact": "test menu dropdown HomePage() serviceContractsIntelligence then loaded",
+          "why": "the header link \"Service Contract Intelligence\", inside a dropdown: opened, then followed"
+        }
+      ]
+    },
+    "test:menu:header:/nori": {
+      "kind": "test",
+      "why": "the header link \"Insurance Policy Intelligence\", inside a dropdown: opened, then followed",
+      "facts": [
+        "test menu dropdown HomePage() nori then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/MenuTest.java",
+          "line": 48,
+          "fact": "test menu dropdown HomePage() nori then loaded",
+          "why": "the header link \"Insurance Policy Intelligence\", inside a dropdown: opened, then followed"
+        }
+      ]
+    },
+    "test:menu:header:/team": {
+      "kind": "test",
+      "why": "the header link \"Team\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() team then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/NavigationTest.java",
+          "line": 27,
+          "fact": "test menu follow HomePage() team then loaded",
+          "why": "the header link \"Team\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/careers": {
+      "kind": "test",
+      "why": "the header link \"Careers\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() careers then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/NavigationTest.java",
+          "line": 35,
+          "fact": "test menu follow HomePage() careers then loaded",
+          "why": "the header link \"Careers\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/resources": {
+      "kind": "test",
+      "why": "the header link \"Resources\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() resources then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/NavigationTest.java",
+          "line": 43,
+          "fact": "test menu follow HomePage() resources then loaded",
+          "why": "the header link \"Resources\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/": {
+      "kind": "test",
+      "why": "the header link \"GreenSand AI Contract Intelligence\", shown on the page: followed",
+      "facts": [
+        "test menu follow ResourcesPage() home then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/resources",
+          "snapshot": "crawl/pages/resources.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/NavigationTest.java",
+          "line": 51,
+          "fact": "test menu follow ResourcesPage() home then loaded",
+          "why": "the header link \"GreenSand AI Contract Intelligence\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:example:/service-contracts-intelligence": {
+      "kind": "test",
+      "why": "the worked example: it has the most controls of any page; a plain test written as a person would, nothing sent",
+      "facts": [
+        "test example ServiceContractsIntelligencePage() loads"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/ServiceContractsIntelligenceExampleTest.java",
+          "line": 29,
+          "fact": "test example ServiceContractsIntelligencePage() loads",
+          "why": "the worked example: it has the most controls of any page; a plain test written as a person would, nothing sent"
+        }
+      ]
+    },
+    "test:one-heading:/ai-quality-infrastructure": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading AiQualityInfrastructurePage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/ai-quality-infrastructure",
+          "snapshot": "crawl/pages/ai-quality-infrastructure.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/SiteTest.java",
+          "line": 34,
+          "fact": "test one-heading AiQualityInfrastructurePage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/service-contracts-intelligence": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading ServiceContractsIntelligencePage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/service-contracts-intelligence",
+          "snapshot": "crawl/pages/service-contracts-intelligence.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/SiteTest.java",
+          "line": 44,
+          "fact": "test one-heading ServiceContractsIntelligencePage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/nori": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading NoriPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/nori",
+          "snapshot": "crawl/pages/nori.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/SiteTest.java",
+          "line": 54,
+          "fact": "test one-heading NoriPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/careers": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading CareersPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://greensand.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/SiteTest.java",
+          "line": 64,
+          "fact": "test one-heading CareersPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:not-found:/suite-builder-no-such-page-d6ddf0de": {
+      "kind": "test",
+      "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)",
+      "facts": [
+        "test not-found /suite-builder-no-such-page-d6ddf0de"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/GeneratedSmokeTest.java",
+          "line": 115,
+          "fact": "test not-found /suite-builder-no-such-page-d6ddf0de",
+          "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)"
+        }
+      ]
+    },
+    "run:requests": {
+      "kind": "run",
+      "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test",
+      "facts": [
+        "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/core/Pace.java",
+          "line": 23,
+          "fact": "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms",
+          "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test"
+        }
+      ]
+    },
+    "ci:github:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci github quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 45,
+          "fact": "ci github quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:github:stories": {
+      "kind": "ci",
+      "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on",
+      "facts": [
+        "ci github stories started on Jira, manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/stories.yml",
+          "line": 16,
+          "fact": "ci github stories started on Jira, manual",
+          "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on"
+        }
+      ]
+    },
+    "ci:github:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci github full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 73,
+          "fact": "ci github full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:github:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci github audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/audit.yml",
+          "line": 36,
+          "fact": "ci github audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:gitlab:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci gitlab quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 31,
+          "fact": "ci gitlab quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:gitlab:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci gitlab full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 56,
+          "fact": "ci gitlab full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:gitlab:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci gitlab audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 135,
+          "fact": "ci gitlab audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:azure:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci azure quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 40,
+          "fact": "ci azure quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:azure:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci azure full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 74,
+          "fact": "ci azure full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:azure:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci azure audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-audit.yml",
+          "line": 24,
+          "fact": "ci azure audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "audit:SITE-04-09412b6e": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-09412b6e \"/team: GreenSand AI\" \"SITE-04 /team: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /team; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-04-09412b6e \"/team: GreenSand AI\" \"SITE-04 /team: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /team; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-48c0cc35": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-48c0cc35 \"/jobs/founding-engineer: GreenSand AI\" \"SITE-04 /jobs/founding-engineer: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /jobs/founding-engineer; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 40,
+          "fact": "audit SITE-04-48c0cc35 \"/jobs/founding-engineer: GreenSand AI\" \"SITE-04 /jobs/founding-engineer: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /jobs/founding-engineer; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-4bc9fb67": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-4bc9fb67 \"/nori: GreenSand AI\" \"SITE-04 /nori: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /nori; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 50,
+          "fact": "audit SITE-04-4bc9fb67 \"/nori: GreenSand AI\" \"SITE-04 /nori: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /nori; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-66dbb8d0": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-66dbb8d0 \"/resources: GreenSand AI\" \"SITE-04 /resources: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /resources; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 60,
+          "fact": "audit SITE-04-66dbb8d0 \"/resources: GreenSand AI\" \"SITE-04 /resources: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /resources; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-8c4c988f": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-8c4c988f \"/jobs/head-of-product: GreenSand AI\" \"SITE-04 /jobs/head-of-product: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /jobs/head-of-product; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 70,
+          "fact": "audit SITE-04-8c4c988f \"/jobs/head-of-product: GreenSand AI\" \"SITE-04 /jobs/head-of-product: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /jobs/head-of-product; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-920e8ffc": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-920e8ffc \"/service-contracts-intelligence: GreenSand AI\" \"SITE-04 /service-contracts-intelligence: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /service-contracts-intelligence; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 81,
+          "fact": "audit SITE-04-920e8ffc \"/service-contracts-intelligence: GreenSand AI\" \"SITE-04 /service-contracts-intelligence: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /service-contracts-intelligence; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-93bdf3b4": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-93bdf3b4 \"/: GreenSand AI\" \"SITE-04 /: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 91,
+          "fact": "audit SITE-04-93bdf3b4 \"/: GreenSand AI\" \"SITE-04 /: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-b2324b26": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-b2324b26 \"/ai-quality-infrastructure: GreenSand AI\" \"SITE-04 /ai-quality-infrastructure: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /ai-quality-infrastructure; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 101,
+          "fact": "audit SITE-04-b2324b26 \"/ai-quality-infrastructure: GreenSand AI\" \"SITE-04 /ai-quality-infrastructure: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /ai-quality-infrastructure; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-04-d282b740": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-04-d282b740 \"/careers: GreenSand AI\" \"SITE-04 /careers: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /careers; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site04AuditTest.java",
+          "line": 111,
+          "fact": "audit SITE-04-d282b740 \"/careers: GreenSand AI\" \"SITE-04 /careers: GreenSand AI shares its title with pages that show other things\": markup title GreenSand AI; on /careers; softer",
+          "why": "the crawl found it (SITE-04); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-9b91e488": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-9b91e488 \"/jobs/head-of-product\" \"SITE-15 /jobs/head-of-product has no main heading (h1) with words\": markup h1; on /jobs/head-of-product"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site15AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-15-9b91e488 \"/jobs/head-of-product\" \"SITE-15 /jobs/head-of-product has no main heading (h1) with words\": markup h1; on /jobs/head-of-product",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-9c16a042": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-9c16a042 \"/team\" \"SITE-15 /team has no main heading (h1) with words\": markup h1; on /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site15AuditTest.java",
+          "line": 40,
+          "fact": "audit SITE-15-9c16a042 \"/team\" \"SITE-15 /team has no main heading (h1) with words\": markup h1; on /team",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-cf5b3008": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-cf5b3008 \"/jobs/founding-engineer\" \"SITE-15 /jobs/founding-engineer has no main heading (h1) with words\": markup h1; on /jobs/founding-engineer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site15AuditTest.java",
+          "line": 49,
+          "fact": "audit SITE-15-cf5b3008 \"/jobs/founding-engineer\" \"SITE-15 /jobs/founding-engineer has no main heading (h1) with words\": markup h1; on /jobs/founding-engineer",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-d90b3e58": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-d90b3e58 \"/resources\" \"SITE-15 /resources has no main heading (h1) with words\": markup h1; on /resources"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site15AuditTest.java",
+          "line": 59,
+          "fact": "audit SITE-15-d90b3e58 \"/resources\" \"SITE-15 /resources has no main heading (h1) with words\": markup h1; on /resources",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-ffaee1b2": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-ffaee1b2 \"/\" \"SITE-15 / has no main heading (h1) with words\": markup h1; on /"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site15AuditTest.java",
+          "line": 68,
+          "fact": "audit SITE-15-ffaee1b2 \"/\" \"SITE-15 / has no main heading (h1) with words\": markup h1; on /",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-2f369778": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-2f369778 \"x-content-type-options\" \"SITE-24 x-content-type-options no page sends it\": header / x-content-type-options absent"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site24AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-24-2f369778 \"x-content-type-options\" \"SITE-24 x-content-type-options no page sends it\": header / x-content-type-options absent",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-7ea5b451": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site24AuditTest.java",
+          "line": 39,
+          "fact": "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-cad315d8": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site24AuditTest.java",
+          "line": 48,
+          "fact": "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-e6114362": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-e6114362 \"strict-transport-security\" \"SITE-24 strict-transport-security no page sends it\": header / strict-transport-security absent"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site24AuditTest.java",
+          "line": 57,
+          "fact": "audit SITE-24-e6114362 \"strict-transport-security\" \"SITE-24 strict-transport-security no page sends it\": header / strict-transport-security absent",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-28-7eb6515f": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-28); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-28-7eb6515f \"missing\" \"SITE-28 missing the sitemap lists no address\": file /sitemap.xml no-sitemap"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site28AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-28-7eb6515f \"missing\" \"SITE-28 missing the sitemap lists no address\": file /sitemap.xml no-sitemap",
+          "why": "the crawl found it (SITE-28); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-29-8802ab17": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-29); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-29-8802ab17 \"security.txt\" \"SITE-29 security.txt answers 200, with no Contact line\": file /.well-known/security.txt no-contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site29AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-29-8802ab17 \"security.txt\" \"SITE-29 security.txt answers 200, with no Contact line\": file /.well-known/security.txt no-contact",
+          "why": "the crawl found it (SITE-29); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-31-cb1c16b4": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-31); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-31-cb1c16b4 \"https://www.greensand.ai\" \"SITE-31 https://www.greensand.ai answers 200 itself, not sending visitors to https://greensand.ai\": status https://www.greensand.ai/ twin"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/audit/Site31AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-31-cb1c16b4 \"https://www.greensand.ai\" \"SITE-31 https://www.greensand.ai answers 200 itself, not sending visitors to https://greensand.ai\": status https://www.greensand.ai/ twin",
+          "why": "the crawl found it (SITE-31); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:broken": {
+      "kind": "audit",
+      "why": "the statuses a broken link answers, rendered so no back end decides them",
+      "facts": [
+        "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/Audit.java",
+          "line": 30,
+          "fact": "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599",
+          "why": "the statuses a broken link answers, rendered so no back end decides them"
+        }
+      ]
+    },
+    "audit:version": {
+      "kind": "audit",
+      "why": "what a header announcing a version is, rendered so no back end decides it",
+      "facts": [
+        "audit version (?:^|[\\s/(]|\\bv)\\d"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/greensand/tests/core/Versions.java",
+          "line": 14,
+          "fact": "audit version (?:^|[\\s/(]|\\bv)\\d",
+          "why": "what a header announcing a version is, rendered so no back end decides it"
+        }
+      ]
+    },
+    "audit:unchecked:SITE-05": {
+      "kind": "audit",
+      "why": "it is about the whole site, and the smoke tests' not-found test checks it on every run",
+      "facts": [
+        "audit unchecked SITE-05"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/Audit.java",
+          "line": 33,
+          "fact": "audit unchecked SITE-05",
+          "why": "it is about the whole site, and the smoke tests' not-found test checks it on every run"
+        }
+      ]
+    },
+    "family:audit": {
+      "kind": "family",
+      "why": "a suite built with --audit: the audit tests run when asked for by name, never retried",
+      "facts": [
+        "family audit: on request; kind audit"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/framework/Family.java",
+          "line": 75,
+          "fact": "family audit: on request; kind audit",
+          "why": "a suite built with --audit: the audit tests run when asked for by name, never retried"
+        }
+      ]
+    },
+    "tests:switch": {
+      "kind": "tests",
+      "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again",
+      "facts": [
+        "tests switch disabled false"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/greensand/tests/cases/signin/UserSignInTest.java",
+          "line": 28,
+          "fact": "tests switch disabled false",
+          "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again"
+        }
+      ]
+    },
+    "test:link:/": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link / was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 3,
+          "fact": "test link / was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/resources": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /resources was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 4,
+          "fact": "test link /resources was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/team": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /team was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 5,
+          "fact": "test link /team was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/products/ai-quality-infrastructure": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /products/ai-quality-infrastructure was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 6,
+          "fact": "test link /products/ai-quality-infrastructure was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/service-contracts-intelligence": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /service-contracts-intelligence was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 7,
+          "fact": "test link /service-contracts-intelligence was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/nori": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /nori was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 8,
+          "fact": "test link /nori was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/careers": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /careers was 200 from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 9,
+          "fact": "test link /careers was 200 from /, /resources, /team",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/jobs/founding-engineer": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /jobs/founding-engineer was 200 from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 10,
+          "fact": "test link /jobs/founding-engineer was 200 from /careers",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/jobs/head-of-product": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /jobs/head-of-product was 200 from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 11,
+          "fact": "test link /jobs/head-of-product was 200 from /careers",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/company/greensand-ai/?viewAsMember=true": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://www.linkedin.com/company/greensand-ai/?viewAsMember=true was 200 alive from /, /resources, /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 3,
+          "fact": "test external link https://www.linkedin.com/company/greensand-ai/?viewAsMember=true was 200 alive from /, /resources, /team",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/sjain74/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/sjain74/ was 999 barred from /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 4,
+          "fact": "test external link https://www.linkedin.com/in/sjain74/ was 999 barred from /team",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/ashishcrm/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/ashishcrm/ was 999 barred from /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 5,
+          "fact": "test external link https://www.linkedin.com/in/ashishcrm/ was 999 barred from /team",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/deniseolivares/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/deniseolivares/ was 999 barred from /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 6,
+          "fact": "test external link https://www.linkedin.com/in/deniseolivares/ was 999 barred from /team",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/samvitj/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/samvitj/ was 999 barred from /team"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 7,
+          "fact": "test external link https://www.linkedin.com/in/samvitj/ was 999 barred from /team",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://aiqi.greensand.ai/login": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://aiqi.greensand.ai/login was 200 alive from /ai-quality-infrastructure"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 8,
+          "fact": "test external link https://aiqi.greensand.ai/login was 200 alive from /ai-quality-infrastructure",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://sci.greensand.ai/login": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://sci.greensand.ai/login was 200 alive from /service-contracts-intelligence"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 9,
+          "fact": "test external link https://sci.greensand.ai/login was 200 alive from /service-contracts-intelligence",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://sci.greensand.ai/register": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://sci.greensand.ai/register was 200 alive from /service-contracts-intelligence"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 10,
+          "fact": "test external link https://sci.greensand.ai/register was 200 alive from /service-contracts-intelligence",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://nori.greensand.ai/sign-in": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://nori.greensand.ai/sign-in was 200 alive from /nori"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 11,
+          "fact": "test external link https://nori.greensand.ai/sign-in was 200 alive from /nori",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    }
+  }
+}
